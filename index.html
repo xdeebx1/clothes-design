@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"
+    />
+    <title>صمّم لنفسك</title>
+    <meta name="description" content="صمّم تيشرت أو هودي أو قميص أو بلوفر أو جاكيت بنفسك واطبعه" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="icon" href="icon.svg" />
+    <link rel="preload" href="fonts/t-bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="f/tee-0-a.webp" as="image" />
+    <link rel="stylesheet" href="app.css" />
+    <style>
+      .boot {
+        opacity: 0;
+        animation: boot 0.3s 0.7s forwards;
+      }
+      @keyframes boot {
+        to {
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot">
+        <i class="blob" style="width: 30px; height: 30px"></i><b>بنجهّز صمّم لنفسك</b>
+      </div>
+    </div>
+    <script>
+      CHUNKS = {
+        studio: ["c/studio.js", "c/three.module.js", "c/pixel-buffer.js"],
+        tee: ["c/garments/tee.js"],
+        hoodie: ["c/garments/hoodie.js"],
+        shirt: ["c/garments/shirt.js"],
+        pull: ["c/garments/pull.js"],
+        jacket: ["c/garments/jacket.js"],
+      };
+    </script>
+    <script>
+      function boom() {
+        document.getElementById("app").innerHTML =
+          '<div class="stop0"><b>الصفحة ما حمّلتش</b><p>اتأكد من النت وجرّب تاني</p><button onclick="location.reload()">حاول تاني</button></div>';
+      }
+    </script>
+    <script type="module" src="app.js" onerror="boom()"></script>
+    <noscript>شغّل الجافاسكريبت عشان تصمّم</noscript>
+  </body>
+</html>

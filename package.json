@@ -1,0 +1,10 @@
+{
+  "name": "clothes-design",
+  "version": "1.0.0",
+  "private": true,
+  "description": "صمّم لنفسك — استوديو تصميم ملابس ثلاثي الأبعاد (ملفات ثابتة، من غير build)",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "start": "python3 -m http.server 8080"
+  }
+}
